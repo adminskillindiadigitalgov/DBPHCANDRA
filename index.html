@@ -104,13 +104,20 @@
       justify-content: center;
     }
 
-    .brand-left img,
-    .brand-right img {
-      width: 100%;
-      max-width: 260px;
-      height: 66px;
-      object-fit: contain;
-    }
+      .brand-left img,
+      .brand-right img {
+          width: 100%;
+          max-width: 260px;
+          height: 66px;
+          object-fit: contain;
+      }
+      
+      /* Make only the LEFT logo smaller */
+      .brand-left img {
+          max-width: 170px;
+          height: 55px;
+          object-fit: contain;
+      }
 
     .brand-center img {
       width: 120px;
